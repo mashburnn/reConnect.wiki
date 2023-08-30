@@ -1,1 +1,2 @@
-Welcome to the EzThreads wiki!
+# Meeting 8/30/2023
+Today, we began work on the SRS document.
