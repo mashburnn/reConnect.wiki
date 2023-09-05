@@ -1,2 +1,5 @@
 # Meeting 1 (8/30/2023)
 Today, we began work on the SRS document. We filled out large portions of Sections 1, 4, and 5. Tasks were distributed among the group members for Sections 2 and 3. GitHub was also configured, including the README.md file. We decided on 7 initial requirements that we plan to describe in detail within our SRS document. We scheduled our next meeting for the end of this week.
+
+# Meeting 2 (9/1/2023)
+Today we continued to work on the SRS document. We set a team deadline of Wednesday for the draft of our document to be completed. We plan to work on the document independently until this deadline. We also began to roughly plan our initial design phase, and discussed the possibility of creating sketches of our web application at one of our next few meetings. We also agreed on general areas that each member would like to work on within the application, and will give more specific work assignments in the near future.
