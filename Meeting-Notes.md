@@ -1,5 +1,21 @@
 # Meeting 1 (8/30/2023)
-Today, we began work on the SRS document. We filled out large portions of Sections 1, 4, and 5. Tasks were distributed among the group members for Sections 2 and 3. GitHub was also configured, including the README.md file. We decided on 7 initial requirements that we plan to describe in detail within our SRS document. We scheduled our next meeting for the end of this week.
+- 12:00 PM - Instructions on SRS document and Spring 1 were given by the Teaching Assistant.
+- 12:14 PM - We created a shared document for completing SRS. 
+- 12:16 PM - We filled out large portions of Sections 1, 4, and 5. 
+- 12:21 PM - Tasks were distributed among the group members for Sections 2 and 3. 
+- 12:34 PM - GitHub was configured, including the README.md file. 
+- 12:45 PM - We decided on 7 initial requirements that we plan to describe in detail within our SRS document. We scheduled our next meeting for the end of this week.
+- 12:58 PM - Meeting adjourned.
 
 # Meeting 2 (9/1/2023)
-Today we continued to work on the SRS document. We set a team deadline of Wednesday for the draft of our document to be completed. We plan to work on the document independently until this deadline. We also began to roughly plan our initial design phase, and discussed the possibility of creating sketches of our web application at one of our next few meetings. We also agreed on general areas that each member would like to work on within the application, and will give more specific work assignments in the near future.
+- 11:32 AM - Overall discussion of current state of SRS document. We agree that the document is coming along but there is work to be done before the next lab meeting. 
+- 11:40 AM - We set a team deadline of Wednesday for the draft of our document to be completed. We plan to work on the document independently until this deadline. 
+- 11:46 AM - We began to roughly plan our initial design phase, and discussed the possibility of creating sketches of our web application at one of our next few meetings. We also agreed on general areas that each member would like to work on within the application, and will give more specific work assignments in the near future.
+- 11:50 AM - Meeting adjourned.
+
+# Meeting 3 (9/6/2023)
+- 12:00 PM - SRS document was reviewed by team members. We decided that the content present was satisfactory, with small formatting changes to be made.
+- 12:08 PM - SRS document was reviewed by Teaching Assistant. Feedback was given on the document itself - we plan to implement this feedback by adding more detail to system responses.
+- 12:09 PM - Repository was reviewed by Teaching Assistant. The meeting notes were updated to more accurately reflect the timeframe of meeting progress.
+- 12:25 PM - Branches were added to the repository for each team member to contribute SRS requirements to the in-repo text file. Absent members were instructed on how to complete the pull request requirement for Sprint 1. 
+- 12:32 PM - Meeting adjourned.
