@@ -1,1 +1,1 @@
-Welcome to the EzThreads wiki!
+Welcome to the ReConnect wiki!
