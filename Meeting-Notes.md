@@ -22,4 +22,8 @@
 
 # Meeting 4 (9/13/2023)
 - 12:00 PM - Sprint 2 rubric was reviewed with TA.
-- 
+- 12:04 PM - We reviewed use case diagrams as a group.
+- 12:08 PM - We began a shared document for diagram creation. We discussed what functionalities would be present, and also began setup for class diagrams.
+- 12:13 PM - We identified our basic outline, including user, system, and database entities. We decided to base functionalities off of the previously created SRS document.
+- 12:24 PM - We implemented several functionalities, including create account, log in, log out, view home page, view profile, create snippit, and more. We made plans to add the rest of the functionalities at our next meeting.
+- 12:25 PM - Meeting adjourned.
