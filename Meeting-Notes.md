@@ -19,3 +19,7 @@
 - 12:09 PM - Repository was reviewed by Teaching Assistant. The meeting notes were updated to more accurately reflect the timeframe of meeting progress.
 - 12:25 PM - Branches were added to the repository for each team member to contribute SRS requirements to the in-repo text file. Absent members were instructed on how to complete the pull request requirement for Sprint 1. 
 - 12:32 PM - Meeting adjourned.
+
+# Meeting 4 (9/13/2023)
+- 12:00 PM - Sprint 2 rubric was reviewed with TA.
+- 
