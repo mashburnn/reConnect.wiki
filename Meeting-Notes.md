@@ -27,3 +27,11 @@
 - 12:13 PM - We identified our basic outline, including user, system, and database entities. We decided to base functionalities off of the previously created SRS document.
 - 12:24 PM - We implemented several functionalities, including create account, log in, log out, view home page, view profile, create snippit, and more. We made plans to add the rest of the functionalities at our next meeting.
 - 12:25 PM - Meeting adjourned.
+
+# Meeting 5 (9/20/2023)
+- 12:00 PM - We discussed continuing work for Sprint 2, and talked about what we have done so far. We have majorly completed use case and class diagrams.
+- 12:03 PM - We discussed that future diagrams are yet to be covered in class, and that it will likely be easier to work on them after this lecture. 
+- 12:11 PM - The TA reviewed our current progress. He advised that we add relationships to our class diagrams and begin software development before the end of Sprint 2.
+- 12:25 PM - We made plans to meet before our next official lab meeting, likely this Friday. Then, we will have been taught the rest of the needed diagram layouts, and can work on finishing the rest of our diagrams.
+- 12:44 PM - We planned to divide up software work at our meeting this Friday. We continued to make edits to our use case diagram.
+- 12:55 PM - Meeting adjourned.
