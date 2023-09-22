@@ -35,3 +35,9 @@
 - 12:25 PM - We made plans to meet before our next official lab meeting, likely this Friday. Then, we will have been taught the rest of the needed diagram layouts, and can work on finishing the rest of our diagrams.
 - 12:44 PM - We planned to divide up software work at our meeting this Friday. We continued to make edits to our use case diagram.
 - 12:55 PM - Meeting adjourned.
+
+# Meeting 6 (9/22/2023)
+- 11:30 PM - We discussed diagrams that are left to create.
+- 11:36 PM - We configured drawio to contain all of our diagrams within one file, separated using pages. We discussed splitting the remaining diagrams up by user story, outside of the architecture and component diagrams.
+- 11:45 PM - We decided to aim to have individual diagrams done before our next meeting on Wednesday, and discuss finalizations of them at the next meeting. We will also likely begin discussing development plans this Wednesday.
+- 12:02 PM - Meeting adjourned.
