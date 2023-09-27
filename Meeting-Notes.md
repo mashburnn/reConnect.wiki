@@ -43,4 +43,10 @@
 - 12:02 PM - Meeting adjourned.
 
 # Meeting 7 (9/27/2023)
-- 12:00 PM - 
+- 12:00 PM - We reviewed our diagrams and confirmed that they are all completed.
+- 12:06 PM - The TA reviewed our diagrams and approved our progress.
+- 12:14 PM - We began discussing the distribution of development work. We now have an established frontend and backend team, as written in our Sprint 3 milestone.
+- 12:25 PM - We began discussing possible data structures and structures for our code, focusing on backend structure. We will use separate files for our two classes as well as our database.
+- 12:34 PM - We shifted to discussing frontend structure. Our frontend team will research methods for creating pages, and will begin work on a homepage navigation bar.
+- 12:48 PM - We discussed plans for integrating backend with frontend, and also mentioned that we should work in branches for this portion of the project.
+- 1:10 PM - Meeting adjourned.
