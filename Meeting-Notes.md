@@ -41,3 +41,6 @@
 - 11:36 PM - We configured drawio to contain all of our diagrams within one file, separated using pages. We discussed splitting the remaining diagrams up by user story, outside of the architecture and component diagrams.
 - 11:45 PM - We decided to aim to have individual diagrams done before our next meeting on Wednesday, and discuss finalizations of them at the next meeting. We will also likely begin discussing development plans this Wednesday.
 - 12:02 PM - Meeting adjourned.
+
+# Meeting 7 (9/27/2023)
+- 12:00 PM - 
