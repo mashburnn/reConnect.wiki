@@ -1,5 +1,5 @@
 ## Note to the Reader:
-_This page gives quick access to our diagrams. To view this wiki page as a Google Doc (in a more readable fashion), click [HERE](https://docs.google.com/document/d/1C-Z55UO3BBFFbF4qSNWt8oGZev4A2jaV6LR4tJuqWII/edit?usp=sharing)._
+_This page gives quick access to our diagrams. To view this wiki page as a Google Doc (in a more readable fashion), click [HERE](https://drive.google.com/file/d/1AgczkCMCgL3ZcnX3-PeCVn-sgvnE1uY2/view?usp=sharing)._
 
 # Requirements Modeling
 
