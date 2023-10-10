@@ -50,3 +50,12 @@
 - 12:34 PM - We shifted to discussing frontend structure. Our frontend team will research methods for creating pages, and will begin work on a homepage navigation bar.
 - 12:48 PM - We discussed plans for integrating backend with frontend, and also mentioned that we should work in branches for this portion of the project.
 - 1:10 PM - Meeting adjourned.
+
+# Meeting 8 (10/4/2023)
+- 12:00 PM - We confirmed with the TA that our Sprint 2 requirements were complete.
+- 12:04 PM - We began to discuss our initial development efforts, including what has been written and what is yet to be written.
+- 12:12 PM - We reiterated the direct sections of the app that each member will be taking care of.
+- 12:24 PM - We focused on discussing the front end of the app, how it is hosted locally, and how the basic structure of the interface should look.
+- 12:37 PM - We shifted to discussing the back end classes and how they will connect with the front end.
+- 12:48 PM - We decided to continue focusing on our respective assigned tasks for the next week, with the hope that we can continue with further assignments at the next meeting.
+- 12:55 PM - Meeting adjourned.
