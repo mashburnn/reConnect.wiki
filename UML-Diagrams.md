@@ -10,7 +10,7 @@ _This page gives quick access to our diagrams. To view this wiki page as a Googl
 
 ## Class Diagrams
 
-![image](https://github.com/ManishKansana/reConnect/assets/113923272/15674f4d-ca0c-4d8a-9018-f364dfacad13)
+![image](https://github.com/ManishKansana/reConnect/assets/113923272/0524fbf9-ee02-46e4-9844-d930a65ea2bb)
 
 ## Sequence Diagrams
 
