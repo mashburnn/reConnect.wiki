@@ -59,3 +59,13 @@
 - 12:37 PM - We shifted to discussing the back end classes and how they will connect with the front end.
 - 12:48 PM - We decided to continue focusing on our respective assigned tasks for the next week, with the hope that we can continue with further assignments at the next meeting.
 - 12:55 PM - Meeting adjourned.
+
+# Meeting 9 (10/11/2023)
+- 12:00 PM - We went over official requirements for Sprint 3 with the TA.
+- 12:06 PM - We continued our discussion of development goals from the previous meeting.
+- 12:14 PM - We began focusing on planning the frontend design, largely centered around functionality.
+- 12:25 PM - We discussed possibilities for color schemes, layouts, and overall design choices.
+- 12:36 PM - We set an overall goal to complete basic functional frontend pages as soon as possible, in order to allow functionality integration.
+- 12:42 PM - We looked at possible design schemes and patterns.
+- 12:55 PM - We discussed remaining work for backend and future plans for work in index.js.
+- 1:01 PM - Meeting adjourned.
