@@ -69,3 +69,13 @@
 - 12:42 PM - We looked at possible design schemes and patterns.
 - 12:55 PM - We discussed remaining work for backend and future plans for work in index.js.
 - 1:01 PM - Meeting adjourned.
+
+# Meeting 10 (10/18/2023)
+- 12:00 PM - The TA went over grading results from Sprint 2 and checked our Sprint 3 progress.
+- 12:07 PM - We heavily discussed the current state of our User and Post classes. Frontend has progressed with a navigation bar but we're still waiting on a home page.
+- 12:11 PM - We debugged the getters and setters of the Post class and merged the User class. We made plans to test the classes in conjunction with database functions to make sure they all work together.
+- 12:19 PM - We discussed future logistics for developing the rest of the frontend. We have a couple pages left to create on top of the home page.
+- 12:26 PM - We went over some conceptual planning for the architecture of the app, just to make sure we are all on the same page
+- 12:35 PM - We reviewed the purpose of the socket handlers in index.js and how we will create functions/functionality to support the intended behavior of these handlers.
+- 12:46 PM - We made plans to work on specific functionalities over the next few days and to report further in Discord as we progress. We set a goal for the next meeting to have a largely functional skeleton with minimal lacking sections.
+- 12:59 PM - Meeting adjourned.
