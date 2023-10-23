@@ -79,3 +79,9 @@
 - 12:35 PM - We reviewed the purpose of the socket handlers in index.js and how we will create functions/functionality to support the intended behavior of these handlers.
 - 12:46 PM - We made plans to work on specific functionalities over the next few days and to report further in Discord as we progress. We set a goal for the next meeting to have a largely functional skeleton with minimal lacking sections.
 - 12:59 PM - Meeting adjourned.
+
+# Meeting 11 (10/20/23)
+- 12:00 PM - We discussed Evan's work on the updated index.html file, including design choices and how it will integrate with existing code.
+- 12:06 PM - We discussed other progress made since the last meeting, including merging of classes and database code.
+- 12:13 PM - We discussed what is left to work on, including adding functionality to the front end and socket connection code.
+- 12:24 PM - Meeting adjourned.
