@@ -85,3 +85,13 @@
 - 12:06 PM - We discussed other progress made since the last meeting, including merging of classes and database code.
 - 12:13 PM - We discussed what is left to work on, including adding functionality to the front end and socket connection code.
 - 12:24 PM - Meeting adjourned.
+
+# Meeting 12 (10/25/23)
+- 12:00 PM - We reviewed our current progress with the TA and established areas to improve on before next week's demonstration.
+- 12:12 PM - We discussed our general state and identified key specifications that are left to implement.
+- 12:26 PM - We delegated specific work to certain members, then shifted to discussed the interface's design as a group.
+- 12:38 PM - We decided on a distinctive color scheme and reiterated work to be done.
+- 12:56 PM - Meeting adjourned.
+
+# Meeting 13 (10/30/23)
+TBD
