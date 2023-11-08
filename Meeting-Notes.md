@@ -93,5 +93,5 @@
 - 12:38 PM - We decided on a distinctive color scheme and reiterated work to be done.
 - 12:56 PM - Meeting adjourned.
 
-# Meeting 13 (10/30/23)
-TBD
+# Meeting 13 (11/8/23)
+- 12:00 PM - We reviewed deliverables and expectations for Sprint 4 with the TA.
