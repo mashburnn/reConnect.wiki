@@ -1,12 +1,14 @@
 Welcome to the ReConnect wiki!
 
-# Sprint 2 Deliverables
-Here you can find a directory of the deliverables for Sprint 2.
+# Sprint 4 Deliverables
+Here you can find a directory of the deliverables for Sprint 4.
+
+Click [HERE](null) to view the reConnect Release Summary.
+
+Click [HERE](null) to view the reConnect Test Plan.
 
 
-Click [HERE](https://github.com/ManishKansana/reConnect/wiki/UML-Diagrams) to view our UML Diagrams (includes Requirements Modeling and Design).
-
-Click [HERE](https://github.com/ManishKansana/reConnect/wiki/User-Stories) (and scroll to the bottom) to view a task breakdown of our user stories.
+Click [HERE](null) to view our User Stories, including a task breakdown for acceptance testing.
 
 Click [HERE](https://github.com/ManishKansana/reConnect/wiki/Meeting-Notes) to view our meeting minutes.
 
