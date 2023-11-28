@@ -95,3 +95,18 @@
 
 # Meeting 13 (11/8/23)
 - 12:00 PM - We reviewed deliverables and expectations for Sprint 4 with the TA.
+- 12:12 PM - We discussed possible additional features with the entire team.
+- 12:34 PM - We decided to begin our approach to unit testing next week. Acceptance testing can start as soon as possible and will be done manually.
+- 12:54 PM - Meeting adjourned.
+
+# Meeting 14 (11/15/23)
+- 12:00 PM - We reviewed past and future progress on the program, as far as additional features.
+- 12:12 PM - We informed the TA of our plan to integrate a dark mode for our program, and this was approved (but will not grant bonus points as a major bonus feature).
+- 12:29 PM - We deliberated and decided to use Jest as our testing framework for unit testing.
+- 12:34 PM - We divided up unit tests among the backend team, and communicated desires for changes to the frontend team.
+- 12:41 PM - Meeting adjourned.
+
+# Meeting 15 (11/27/23)
+- 3:00 PM - We discussed recent progress on test cases and made plans to finalize their merges and integration within the CI environment.
+- 3:14 PM - We discussed changes to make to our presentation before tomorrow, and made plans to integrate them.
+- 3:32 PM - Meeting adjourned. 
